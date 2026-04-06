@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iStoria Study Coach — Review Reports</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f4f0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 16px; }
+  .cover { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: white; border-radius: 20px; padding: 48px; max-width: 640px; width: 100%; text-align: center; margin-bottom: 32px; }
+  .label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; opacity: 0.5; margin-bottom: 12px; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+  .subtitle { font-size: 14px; opacity: 0.6; margin-bottom: 32px; }
+  .cards { display: flex; flex-direction: column; gap: 16px; max-width: 640px; width: 100%; }
+  .card { background: white; border-radius: 16px; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); text-decoration: none; color: inherit; display: flex; align-items: center; gap: 20px; transition: transform 0.15s, box-shadow 0.15s; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+  .card-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+  .icon-session { background: #e0f2f1; }
+  .icon-persona { background: #ede9fe; }
+  .card-body { flex: 1; }
+  .card-title { font-size: 17px; font-weight: 600; margin-bottom: 4px; color: #1a1a2e; }
+  .card-desc { font-size: 13px; color: #666; line-height: 1.5; }
+  .card-meta { font-size: 11px; color: #aaa; margin-top: 6px; letter-spacing: 0.5px; }
+  .arrow { font-size: 20px; opacity: 0.3; }
+  .footer { margin-top: 32px; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="label">iStoria · Study Coach</div>
+    <h1>Review Reports</h1>
+    <div class="subtitle">April 2026 · Internal · Confidential</div>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="session-review.html">
+      <div class="card-icon icon-session">🎯</div>
+      <div class="card-body">
+        <div class="card-title">Pair Review — Session Walkthrough</div>
+        <div class="card-desc">Full A2 student journey: Login → Warmup → Homework → Writing → Feedback → Summary. Step-by-step with screenshots and live bug observations.</div>
+        <div class="card-meta">April 6, 2026 · 10 bugs found · Abdullah × Claude</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="card" href="persona-review.html">
+      <div class="card-icon icon-persona">👥</div>
+      <div class="card-body">
+        <div class="card-title">Pilot Persona Review</div>
+        <div class="card-desc">Three student personas (Nour A2, Khalid B1, Rima B2) simulated through the full session. Pedagogical assessment by Fatimah, product synthesis by Alaa.</div>
+        <div class="card-meta">April 6–7, 2026 · 5 agents · All three sessions: FAIL · Pilot: Needs fixes</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+
+  <div class="footer">iStoria · Confidential · April 2026</div>
+</body>
+</html>
